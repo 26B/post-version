@@ -4,7 +4,7 @@
  * Plugin Name: Post Version
  * Plugin URI:  https://github.com/26B/post-version
  * Description: A WordPress Plugin to version your posts.
- * Version:     0.0.3
+ * Version:     0.0.4
  * Author:      26B
  * Author URI:  https://26b.io/
  * License:     GPL-2.0+
@@ -40,6 +40,6 @@ if ( ! defined( 'WPINC' ) ) {
  * @since 0.0.1
  */
 \add_action( 'plugins_loaded', function () {
-	$plugin = new TwentySixB\WP\Plugin\PostVersion\Plugin( 'post-version', '0.0.3' );
+	$plugin = new TwentySixB\WP\Plugin\PostVersion\Plugin( 'post-version', '0.0.4' );
 	$plugin->run();
 } );
